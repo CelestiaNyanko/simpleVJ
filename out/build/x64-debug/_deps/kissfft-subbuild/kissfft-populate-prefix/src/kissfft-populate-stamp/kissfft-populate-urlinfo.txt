@@ -1,0 +1,12 @@
+# This is a generated file and its contents are an internal implementation detail.
+# The download step will be re-executed if anything in this file changes.
+# No other meaning or use of this file is supported.
+
+method=url
+command=C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/download-kissfft-populate.cmake;COMMAND;C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/verify-kissfft-populate.cmake;COMMAND;C:/Program Files/Microsoft Visual Studio/18/Community/Common7/IDE/CommonExtensions/Microsoft/CMake/CMake/bin/cmake.exe;-DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE;-P;C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/extract-kissfft-populate.cmake
+source_dir=C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-src
+work_dir=C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps
+url(s)=https://github.com/mborgerding/kissfft/archive/refs/tags/131.2.0.tar.gz
+hash=
+      no_extract=
+

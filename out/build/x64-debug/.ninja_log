@@ -1,0 +1,126 @@
+# ninja log v7
+26	53	8186999497574218	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+91	488	8167480673942858	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_time.c.obj	dda761902de5a29c
+74	503	8167480673775307	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_init.c.obj	6aa0f3d486ce47d1
+68	516	8167480673704365	_deps/glfw-build/src/CMakeFiles/glfw.dir/window.c.obj	89e6f9e284cad25b
+57	531	8167480673596015	_deps/glfw-build/src/CMakeFiles/glfw.dir/monitor.c.obj	61b6ba60c5ccacde
+97	545	8167480673996502	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_thread.c.obj	c26c898c4e46c36f
+102	561	8167480674047809	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_window.c.obj	5873264bc23358b6
+51	574	8167480673535601	_deps/glfw-build/src/CMakeFiles/glfw.dir/input.c.obj	6c8a43f88152b68f
+80	584	8167480673820825	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_joystick.c.obj	e5157b73a36128a5
+40	596	8167480673427523	_deps/glfw-build/src/CMakeFiles/glfw.dir/context.c.obj	2db77a02a38f50d0
+107	607	8167480674100754	_deps/glfw-build/src/CMakeFiles/glfw.dir/wgl_context.c.obj	86f16e643b6d4281
+63	618	8167480673649748	_deps/glfw-build/src/CMakeFiles/glfw.dir/vulkan.c.obj	e3a19d8e0f92b30d
+46	631	8167480673483142	_deps/glfw-build/src/CMakeFiles/glfw.dir/init.c.obj	115fc8c8148c48bb
+113	643	8167480674154173	_deps/glfw-build/src/CMakeFiles/glfw.dir/egl_context.c.obj	6cdab5680d3a718b
+118	658	8167480674201065	_deps/glfw-build/src/CMakeFiles/glfw.dir/osmesa_context.c.obj	a684d9abb4c16da7
+86	661	8167480673887949	_deps/glfw-build/src/CMakeFiles/glfw.dir/win32_monitor.c.obj	8c12b3c074dd9763
+123	672	8167480674252724	CMakeFiles/IMGUI.dir/_deps/imgui-src/imgui_demo.cpp.obj	6670f25075a097c6
+128	674	8167480674307993	CMakeFiles/IMGUI.dir/_deps/imgui-src/imgui_draw.cpp.obj	5adc9c17bcb1e163
+57	101	8183930494865232	drives/testDrive1/CMakeFiles/copyAssetstestDrive1	2ae88d3c44c67a4b
+57	101	8183930494865232	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive1/CMakeFiles/copyAssetstestDrive1	2ae88d3c44c67a4b
+136	861	8168922909650044	core/CMakeFiles/core.dir/CShade/Vertex.cpp.obj	56f5050a826da709
+661	874	8167480679640181	libs/glfw3.lib	270a4bf78bb25e9a
+142	870	8168922909705446	core/CMakeFiles/core.dir/externalLibs/glad.cpp.obj	46d2aa30aafe9eb7
+134	967	8167480674359491	CMakeFiles/IMGUI.dir/_deps/imgui-src/imgui_tables.cpp.obj	801ae9d13e9f953e
+147	881	8168922909767837	core/CMakeFiles/core.dir/externalLibs/stb_image.cpp.obj	a5e5728bc8aae15
+531	1114	8167480678340603	CMakeFiles/IMGUI.dir/_deps/imgui-src/backends/imgui_impl_opengl3.cpp.obj	75d3146b053186c0
+490	1119	8167480677924496	CMakeFiles/IMGUI.dir/_deps/imgui-src/imgui_widgets.cpp.obj	2d39a38960928a0f
+131	899	8168922909599917	core/CMakeFiles/core.dir/CShade/UtilsTRS.cpp.obj	c1bb8dc9998e0b9e
+517	1286	8167480678205215	CMakeFiles/IMGUI.dir/_deps/imgui-src/backends/imgui_impl_glfw.cpp.obj	10f68b07decc67d3
+503	1390	8167480678064871	CMakeFiles/IMGUI.dir/_deps/imgui-src/imgui.cpp.obj	23aae2456c9d7632
+120	1231	8168922909485629	core/CMakeFiles/core.dir/CShade/MeshUtils.cpp.obj	ea8175aee3f0b215
+59	981	8186012848260895	core/CMakeFiles/core.dir/CShade/AudioAccumulator.cpp.obj	b9d23166269082f0
+546	1752	8167480678492323	_deps/glm-build/glm/CMakeFiles/glm.dir/detail/glm.cpp.obj	9aad59fb4ec97aae
+56	117	8167481305675318	libs/IMGUI.lib	c5607213c2c98a33
+64	121	8167481305745507	libs/glm.lib	31ec64b08775e4bd
+125	1206	8168922909539270	core/CMakeFiles/core.dir/CShade/Shader.cpp.obj	d8075160b20bd600
+981	1038	8186012857486579	libs/core.lib	4108626af4f1472c
+113	1066	8178121643507750	drives/testDrive1/CMakeFiles/testDrive1.dir/main.cpp.obj	11b4bfe2fc1dcdca
+1066	1229	8178121653043447	bin/testDrive1.exe	d2acde0ebdd0b00a
+154	200	8168922909829862	drives/easyVJ/CMakeFiles/copyAssetseasyVJ	b41e9ce4d9cc43b1
+154	200	8168922909829862	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/easyVJ/CMakeFiles/copyAssetseasyVJ	b41e9ce4d9cc43b1
+90	853	8168922909193916	_deps/kissfft-build/CMakeFiles/kissfft.dir/kfc.c.obj	14463f06927fb7ee
+108	857	8168922909369321	_deps/kissfft-build/CMakeFiles/kissfft.dir/kiss_fftr.c.obj	21c773cdeeaa175d
+102	859	8168922909314349	_deps/kissfft-build/CMakeFiles/kissfft.dir/kiss_fftndr.c.obj	651372b9274a986e
+97	860	8168922909261683	_deps/kissfft-build/CMakeFiles/kissfft.dir/kiss_fftnd.c.obj	16fe7a4f280f9d04
+82	862	8168922909112223	_deps/kissfft-build/CMakeFiles/kissfft.dir/kiss_fft.c.obj	3bc6768b63258654
+62	132	8168923064497064	libs/kissfft-float.lib	756af6f2cfb35a1c
+65	279	8186999497966025	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+65	279	8186999497966025	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+279	1820	8186999500119342	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1821	2101	8186999515528762	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+32	60	8187000020374948	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+73	283	8187000020775544	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+73	283	8187000020775544	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+283	1332	8187000022884641	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1332	1510	8187000033372538	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+27	56	8187000319316330	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+68	270	8187000319733163	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+68	270	8187000319733163	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+270	1308	8187000321756369	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1308	1567	8187000332135479	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+27	57	8187003018807235	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+71	283	8187003019253951	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+71	283	8187003019253951	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+284	1334	8187003021379182	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1335	1521	8187003031886693	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+26	53	8187003879588451	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+65	277	8187003879979482	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+65	277	8187003879979482	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+22	50	8187004404240537	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+61	276	8187004404622402	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+61	276	8187004404622402	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+24	54	8187017090203698	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+65	271	8187017090611346	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+65	271	8187017090611346	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+271	1599	8187017092672591	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1600	1862	8187017105959226	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+29	57	8187017509565870	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+69	276	8187017509963419	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+69	276	8187017509963419	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+276	1325	8187017512035282	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+1326	1509	8187017522526178	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+26	53	8187032656603083	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+73	287	8187032657080953	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+73	287	8187032657080953	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+287	1536	8187032659210638	drives/testDrive2TheBlackhole/CMakeFiles/testDrive2TheBlackhole.dir/main.cpp.obj	aff410abc6b0b45e
+65	1543	8187032656985299	core/CMakeFiles/core.dir/CShade/AudioAccumulator.cpp.obj	b9d23166269082f0
+1544	1610	8187032671778716	libs/core.lib	4108626af4f1472c
+1610	1868	8187032672436346	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+27	54	8187034395063971	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+67	281	8187034395461276	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+67	281	8187034395461276	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+24	57	8187034996338554	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+71	287	8187034996797600	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+71	287	8187034996797600	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+23	52	8187035217603356	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+64	283	8187035218009416	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+64	283	8187035218009416	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+21	48	8187035460345622	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+61	265	8187035460738846	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+61	265	8187035460738846	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+23	55	8187035911104088	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+69	311	8187035911554940	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+69	311	8187035911554940	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+23	54	8187036630637055	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+68	284	8187036631085218	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+68	284	8187036631085218	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+22	53	8187036757593489	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+67	301	8187036758041139	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+67	301	8187036758041139	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+22	49	8187037468676533	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+62	266	8187037469073564	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+62	266	8187037469073564	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+25	52	8187069378746291	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+71	272	8187069379199041	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+71	272	8187069379199041	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+63	1493	8187069379123914	core/CMakeFiles/core.dir/CShade/AudioAccumulator.cpp.obj	b9d23166269082f0
+1494	1563	8187069393429910	libs/core.lib	4108626af4f1472c
+1563	1753	8187069394122981	bin/testDrive2TheBlackhole.exe	11348ccb6e1755d5
+24	50	8187080580060218	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+61	240	8187080580440851	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+61	240	8187080580440851	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+21	52	8187088640507713	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/CMakeFiles/cmake.verify_globs	2f7929d1e2f0bb6a
+65	266	8187088640952003	drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916
+65	266	8187088640952003	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/drives/testDrive2TheBlackhole/CMakeFiles/copyAssetstestDrive2TheBlackhole	ac234a9dbbb86916

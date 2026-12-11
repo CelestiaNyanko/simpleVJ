@@ -1,0 +1,21 @@
+# ninja log v7
+4	70	8167477804066726	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	eee10260b708d5b3
+4	70	8167477804066726	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-mkdir	eee10260b708d5b3
+71	1260	8167477815954418	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	a856300e27cf1e61
+71	1260	8167477815954418	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-download	a856300e27cf1e61
+1260	1322	8167477816574597	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	f2175f84fba36376
+1260	1322	8167477816574597	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-update	f2175f84fba36376
+1322	1385	8167477817196959	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	82ca0fe87ea83083
+1322	1385	8167477817196959	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-patch	82ca0fe87ea83083
+1385	1445	8167477817806999	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	1965d667e057af7f
+1385	1445	8167477817806999	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-configure	1965d667e057af7f
+1445	1505	8167477818416761	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	53f09f865aa9b86f
+1445	1505	8167477818416761	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-build	53f09f865aa9b86f
+1506	1566	8167477819013340	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	9392e718864fc91b
+1506	1566	8167477819013340	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-install	9392e718864fc91b
+1566	1626	8167477819621446	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	d5e50952413324a5
+1566	1626	8167477819621446	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-test	d5e50952413324a5
+1626	1708	8167477820430646	CMakeFiles/imgui-populate-complete	639ce983331b0452
+1626	1708	8167477820430646	imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	639ce983331b0452
+1626	1708	8167477820430646	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/CMakeFiles/imgui-populate-complete	639ce983331b0452
+1626	1708	8167477820430646	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/imgui-subbuild/imgui-populate-prefix/src/imgui-populate-stamp/imgui-populate-done	639ce983331b0452

@@ -1,0 +1,21 @@
+# ninja log v7
+4	70	8167477823649765	glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	66af28f9d0436bbb
+4	70	8167477823649765	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-mkdir	66af28f9d0436bbb
+70	2007	8167477843022793	glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	e01f19d078fb1a30
+70	2007	8167477843022793	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-download	e01f19d078fb1a30
+2007	2067	8167477843615538	glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	adfa8fd17ef52363
+2007	2067	8167477843615538	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-update	adfa8fd17ef52363
+2068	2128	8167477844226652	glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	78c8246fcf217401
+2068	2128	8167477844226652	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-patch	78c8246fcf217401
+2128	2188	8167477844833305	glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	41b832131b93c66
+2128	2188	8167477844833305	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-configure	41b832131b93c66
+2188	2246	8167477845412770	glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	202fb4defd3d4b74
+2188	2246	8167477845412770	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-build	202fb4defd3d4b74
+2246	2307	8167477846027243	glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	5eee1a0d186f73b8
+2246	2307	8167477846027243	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-install	5eee1a0d186f73b8
+2308	2367	8167477846616366	glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	3b02998bf71c0693
+2308	2367	8167477846616366	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-test	3b02998bf71c0693
+2368	2449	8167477847432999	CMakeFiles/glm-populate-complete	e7fae87f046e8c1f
+2368	2449	8167477847432999	glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	e7fae87f046e8c1f
+2368	2449	8167477847432999	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/CMakeFiles/glm-populate-complete	e7fae87f046e8c1f
+2368	2449	8167477847432999	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glm-subbuild/glm-populate-prefix/src/glm-populate-stamp/glm-populate-done	e7fae87f046e8c1f

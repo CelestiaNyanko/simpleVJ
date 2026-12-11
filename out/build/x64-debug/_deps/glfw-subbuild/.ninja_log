@@ -1,0 +1,21 @@
+# ninja log v7
+4	67	8167477778369699	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	ff8b5f8b3754024e
+4	67	8167477778369699	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-mkdir	ff8b5f8b3754024e
+67	986	8167477787554947	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	124cd77af880ee05
+67	986	8167477787554947	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-download	124cd77af880ee05
+986	1049	8167477788188006	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	3af0b8a65ccba012
+986	1049	8167477788188006	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-update	3af0b8a65ccba012
+1049	1110	8167477788799501	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	20fe0d25df3d1f48
+1049	1110	8167477788799501	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-patch	20fe0d25df3d1f48
+1110	1171	8167477789413227	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	cc9ec9e533b8d8e6
+1110	1171	8167477789413227	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-configure	cc9ec9e533b8d8e6
+1171	1231	8167477790012167	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	f7d768c3f917ce3b
+1171	1231	8167477790012167	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-build	f7d768c3f917ce3b
+1231	1290	8167477790600461	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	d61db142bc2c5b6c
+1231	1290	8167477790600461	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-install	d61db142bc2c5b6c
+1290	1349	8167477791184355	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	23456aaac1ddaecb
+1290	1349	8167477791184355	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-test	23456aaac1ddaecb
+1349	1429	8167477791989316	CMakeFiles/glfw-populate-complete	23a1ca6fd2e93387
+1349	1429	8167477791989316	glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	23a1ca6fd2e93387
+1349	1429	8167477791989316	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate-complete	23a1ca6fd2e93387
+1349	1429	8167477791989316	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/glfw-populate-prefix/src/glfw-populate-stamp/glfw-populate-done	23a1ca6fd2e93387

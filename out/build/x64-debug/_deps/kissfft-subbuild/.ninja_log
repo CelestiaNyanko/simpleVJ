@@ -1,0 +1,21 @@
+# ninja log v7
+4	73	8168428336351759	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-mkdir	5cc531324efbb93b
+4	73	8168428336351759	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-mkdir	5cc531324efbb93b
+5	675	8168429948616784	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-download	991374e3badbb94
+5	675	8168429948616784	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-download	991374e3badbb94
+676	741	8168429949300638	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-update	2071b15242ebe88d
+676	741	8168429949300638	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-update	2071b15242ebe88d
+741	804	8168429949924059	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-patch	e723bc467aa433bd
+741	804	8168429949924059	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-patch	e723bc467aa433bd
+804	864	8168429950529071	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-configure	f42fcb006bc3b464
+804	864	8168429950529071	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-configure	f42fcb006bc3b464
+864	927	8168429951154934	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-build	6ec5313d371f0d06
+864	927	8168429951154934	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-build	6ec5313d371f0d06
+927	994	8168429951825697	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-install	5677986b71fb58db
+927	994	8168429951825697	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-install	5677986b71fb58db
+994	1056	8168429952456659	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-test	111d4526648f7433
+994	1056	8168429952456659	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-test	111d4526648f7433
+1056	1142	8168429953314784	CMakeFiles/kissfft-populate-complete	b48426107d0a7ec5
+1056	1142	8168429953314784	kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-done	b48426107d0a7ec5
+1056	1142	8168429953314784	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/CMakeFiles/kissfft-populate-complete	b48426107d0a7ec5
+1056	1142	8168429953314784	C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/kissfft-subbuild/kissfft-populate-prefix/src/kissfft-populate-stamp/kissfft-populate-done	b48426107d0a7ec5

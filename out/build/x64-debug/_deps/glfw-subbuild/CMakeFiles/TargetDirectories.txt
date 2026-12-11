@@ -1,0 +1,3 @@
+C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/CMakeFiles/glfw-populate.dir
+C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/CMakeFiles/edit_cache.dir
+C:/Users/iinya/Projects/Simple VJ software/simpleVJ/out/build/x64-debug/_deps/glfw-subbuild/CMakeFiles/rebuild_cache.dir
